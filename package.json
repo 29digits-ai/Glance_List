@@ -1,0 +1,22 @@
+{
+  "name": "glancelist",
+  "version": "1.0.0",
+  "description": "GlanceList - a frameless to-do widget that lives on your Windows desktop",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "build": {
+    "appId": "com.glancelist.app",
+    "productName": "GlanceList",
+    "files": ["main.js", "preload.js", "renderer/**", "assets/**", "package.json"],
+    "win": { "target": ["nsis", "portable"], "icon": "assets/icon.png" },
+    "nsis": { "oneClick": true, "perMachine": false, "artifactName": "GlanceList-Setup-${version}.${ext}" },
+    "portable": { "artifactName": "GlanceList-Portable-${version}.${ext}" }
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8"
+  }
+}

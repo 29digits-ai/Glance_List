@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>GlanceList</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div class="drag"></div>
+  <div class="addrow">
+    <input id="newTask" autocomplete="off" spellcheck="false">
+    <button id="addBtn" aria-label="add">+</button>
+  </div>
+  <ul id="list"></ul>
+  <div class="footer">
+    <span id="counter" class="drag"></span>
+    <button id="gear" class="ghost" aria-label="settings">⚙</button>
+    <button id="clearBtn" class="ghost"></button>
+  </div>
+  <div id="grip"></div>
+  <div id="menu" hidden></div>
+  <div id="settings" hidden></div>
+</div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
